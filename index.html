@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Web Learning</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🌐 Web Technologies Learning</h1>
+<p>Learn basics of HTML, CSS, JavaScript, Internet, and API</p>
+
+<div class="user">
+  <input id="username" placeholder="Enter your name">
+  <button onclick="login()">Login</button>
+</div>
+
+<p><b>Points:</b> <span id="points">0</span> 🪙</p>
+
+<hr>
+
+<div id="topics"></div>
+
+<hr>
+
+<div id="lesson">
+  <h2 id="title">Choose a topic</h2>
+  <p id="info"></p>
+
+  <p id="question"></p>
+  <div id="answers"></div>
+
+  <button id="submitBtn" onclick="submitAnswer()" disabled>Submit Answer</button>
+  <p id="message"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
